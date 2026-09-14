@@ -1,5 +1,6 @@
 ---
-status: "🪴 sapling"
+publish: true
+status: 🪴 sapling
 tags:
   - philosophy
   - integral-theory

@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 I want to create a Humane Tech workshop in Melbourne.
 
 I've spoken with the Founders and we have high alignment and their support.

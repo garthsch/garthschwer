@@ -2,7 +2,7 @@
 title: 'Gmail - Why you have to make people angry to build a personal brand'
 date: 2026-05-24
 type: Protocol
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 folder: essays-and-commentary
 tags:

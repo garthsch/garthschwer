@@ -8,6 +8,6 @@ tags:
   - skill-evolution
   - linked-in-posts
 date: 2026-03-01
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 ---

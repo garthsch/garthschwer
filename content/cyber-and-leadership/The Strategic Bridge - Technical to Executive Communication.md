@@ -1,7 +1,8 @@
 ---
+publish: true
 tags: [leadership, communication, mba, strategy]
 created: 2026-01-19
-status: published
+status: 🌳 evergreen
 ---
 
 # The Strategic Bridge: Technical to Executive Communication

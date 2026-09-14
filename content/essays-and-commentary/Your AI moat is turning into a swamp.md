@@ -1,7 +1,7 @@
 ---
 title: Your AI Moat Turning into a Swamp
 date: 2026-05-23
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 ---  
 Your AI moat is turning into a swamp. Here's what that looks like:

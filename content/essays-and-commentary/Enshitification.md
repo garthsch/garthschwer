@@ -1,7 +1,7 @@
 ---
 title: Platform Enshittification
 date: 2026-05-23
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 ---
 

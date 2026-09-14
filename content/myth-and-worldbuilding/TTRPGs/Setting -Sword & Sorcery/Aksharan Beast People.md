@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 To integrate **Beast-men** into **Akshara** without making the Lemurians feel redundant, we need to lean into the **Biomancer/Flesh-Shaper** identity you’ve established.
 
 The Lemurians (The Uplifted) don’t view themselves merely as "Ape-men." They view themselves as the **Perfected Biological Form**. In their worldview, the "Lawgiver" didn't just uplift them; he gave them the keys to the library of evolution.

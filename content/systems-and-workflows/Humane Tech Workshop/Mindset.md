@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 What are our fears about the workshop?
 * will I connect with the right audience?
 * AI and humane tech is something I care about, but does anyone else within Melbourne?

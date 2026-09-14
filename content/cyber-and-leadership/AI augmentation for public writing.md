@@ -1,13 +1,6 @@
 ---
 status: 🪴 sapling
-tags:
-  - cyber-leadership
-  - ai-governance
-  - tech-policy
-  - personal-branding
----
----
-status: "🪴 sapling"
+publish: true
 tags:
   - pedagogy
   - education-reform

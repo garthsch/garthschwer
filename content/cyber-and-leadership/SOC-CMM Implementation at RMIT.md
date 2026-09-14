@@ -1,7 +1,8 @@
 ---
+publish: true
 tags: [cybersecurity, soc, leadership, rmit]
 created: 2026-01-19
-status: published
+status: 🌳 evergreen
 ---
 
 # SOC-CMM Implementation at RMIT

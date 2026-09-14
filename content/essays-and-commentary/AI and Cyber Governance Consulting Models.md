@@ -1,7 +1,6 @@
 ---
 title: The End of the "Billable Hour" Grind in Cyber Governance?
 date: 2026-05-23
-maturity: Sapling
 publish: false
 tags:
   - linked-in-posts

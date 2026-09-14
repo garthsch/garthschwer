@@ -1,3 +1,7 @@
+---
+publish: true
+---
+
 The OGL (Open Game License) scandal of January 2023 stands as a historic case study in consumer revolt. It was a moment when a corporation, Wizards of the Coast (WotC), attempted to alter a 23-year-old legal agreement (OGL 1.0a) that underpinned the entire tabletop roleplaying game (TTRPG) industry.
 The revolt was successful largely because the "consumers" WotC was trying to squeeze were not passive buyers; they were a highly organized community of programmers, systems architects, and lawyers.
 Here is an analysis of how this specific demographic stopped the changes, why they are drawn to TTRPGs, and how WotC’s failure to understand this led to their defeat.

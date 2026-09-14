@@ -1,7 +1,8 @@
 ---
+publish: true
 tags: [human-augmentation, steiner, philosophy, soc, leadership]
 created: 2026-01-19
-status: published
+status: 🌳 evergreen
 ---
 
 # Philosophy of Freedom in SOC Leadership

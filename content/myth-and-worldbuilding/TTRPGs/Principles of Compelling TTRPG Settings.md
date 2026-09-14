@@ -1,4 +1,5 @@
 ---
+publish: true
 tags:
   - TTRPG_Design
   - Worldbuilding

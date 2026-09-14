@@ -97,6 +97,19 @@ Since both the **Explorer** (93+ items) and **Recent Writing** exist in the left
 
 ---
 
+## 4.3. Publish Gate & Maturity Schema (PAI-to-Quartz pattern)
+
+Two frontmatter fields govern what leaves the private vault and reaches `garthschwer.com`. They are separate axes — never conflate them:
+
+- **`publish: true | false`** — the explicit gate. The `explicit-publish` plugin (`quartz.config.yaml`) only emits pages with `publish: true`; anything missing the field or set to `false` is excluded. This is opt-in and fails closed by design: a note synced from the private LifeOS/PAI vault stays private until deliberately flagged. `remove-draft` also stays enabled as defense in depth.
+- **`status: 🌱 seedling | 🪴 sapling | 🌿 budding | 🌳 evergreen`** — editorial maturity, independent of publish intent. A note can be `publish: true` at any maturity stage (the garden is explicitly not "finished ideas only," see `content/index.md`).
+
+Do not use the field name `maturity:` (a since-removed duplicate schema from NotebookLM/Gemini imports) or overload `status:` for anything other than editorial maturity — the Athena/ISA template's `status: active` (task-run state) is a different concept and lives in `zz_templates/`, which is excluded from the build via `ignorePatterns`.
+
+When wiring an automated sync out of the LifeOS/PAI vault, the sync step must write `publish: true` explicitly per note — never assume a default — since the gate fails closed.
+
+---
+
 ## 5. Event Lifecycle & Client Scripts
 
 Quartz v5 operates as a Single Page Application (SPA).

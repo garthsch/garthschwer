@@ -1,4 +1,5 @@
 ---
+publish: true
 tags:
   - "#genre/sword-and-sorcery"
   - "#author/grrm"

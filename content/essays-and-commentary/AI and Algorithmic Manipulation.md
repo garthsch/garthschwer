@@ -1,7 +1,7 @@
 ---
 title: "The Machine Is Manipulating You: Understanding Harmful Behaviors Through AI Injection"
 date: 2026-05-23
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 ---
 

@@ -1,7 +1,8 @@
 ---
+publish: true
 title: "Getting Obsidian, Working Copy, and Shortcuts to Play Nice"
 type: process
-status: "🌱 seedling"
+status: 🌱 seedling
 tags: [pkm, obsidian, ios, git, automation, workflow]
 relationships:
   fueled_by: []

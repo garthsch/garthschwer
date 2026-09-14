@@ -1,4 +1,5 @@
 ---
+publish: true
 status: 🌿 budding
 tags:
   - setting/ancient-apocalypse

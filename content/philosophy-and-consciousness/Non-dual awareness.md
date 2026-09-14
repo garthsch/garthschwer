@@ -1,4 +1,5 @@
 ---
+publish: true
 status: 🌿 budding
 tags:
   - phenomenology

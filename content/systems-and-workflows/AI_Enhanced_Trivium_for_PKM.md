@@ -2,7 +2,7 @@
 title: 'AI-Enhanced Trivium for PKM'
 date: 2026-05-24
 type: Protocol
-maturity: Sapling
+status: 🪴 sapling
 publish: false
 folder: systems-and-workflows
 tags:

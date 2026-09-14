@@ -1,4 +1,5 @@
 ---
+publish: true
 tags:
   - Cybersecurity
   - Incident_Response

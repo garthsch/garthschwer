@@ -1,8 +1,9 @@
 ---
+publish: true
 title: "The AI-CODE Workflow: Transforming PKM into a Context Engine"
 date: 2026-03-29
 tags: ["pkm", "ai", "productivity", "workflow"]
-status: "operational"
+status: 🌳 evergreen
 ---
 
 # The AI-CODE Workflow

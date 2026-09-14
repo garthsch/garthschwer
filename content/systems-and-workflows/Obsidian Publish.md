@@ -1,4 +1,5 @@
 ---
+publish: true
 tags:
   - "#note/concept"
 status: 🪴 sapling

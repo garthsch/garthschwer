@@ -1,5 +1,6 @@
 
 ---
+publish: true
 tags: [psychology, culture, tech, fantasy, literature]
 date: 2025-12-16
 aliases: [Nerds and Fantasy]

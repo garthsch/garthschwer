@@ -1,5 +1,6 @@
 ---
-status: "🌱 seedling"
+publish: true
+status: 🌱 seedling
 tags:
   - trudvang-chronicles
   - cosmology

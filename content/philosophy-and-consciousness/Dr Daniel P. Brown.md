@@ -1,5 +1,6 @@
 ---
-status: "🌿 budding"
+publish: true
+status: 🌿 budding
 tags:
   - psychology
   - meditation
