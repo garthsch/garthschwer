@@ -10,4 +10,5 @@ No notes are published yet. Start with the essays:
 
 - [[essays/automation-takes-the-practice|AI triage erodes the practice that keeps analyst judgment calibrated]]
 - [[essays/index|All essays]]
-- [[talks-about|Talks / About]]
+- [[talks|Talks]]
+- [[about|About]]

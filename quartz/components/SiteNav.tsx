@@ -5,7 +5,8 @@ const SiteNav: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   const slug = fileData.slug ?? ("index" as FullSlug)
   const isEssays = slug === "essays/index" || slug.startsWith("essays/")
   const isNotes = slug === "notes/index" || slug.startsWith("notes/")
-  const isTalksAbout = slug === "talks-about"
+  const isTalks = slug === "talks"
+  const isAbout = slug === "about"
 
   return (
     <nav class="site-nav" aria-label="Primary">
@@ -22,10 +23,16 @@ const SiteNav: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         Notes
       </a>
       <a
-        href={resolveRelative(slug, "talks-about" as FullSlug)}
-        class={isTalksAbout ? "site-nav-link active" : "site-nav-link"}
+        href={resolveRelative(slug, "talks" as FullSlug)}
+        class={isTalks ? "site-nav-link active" : "site-nav-link"}
       >
-        {"Talks & About"}
+        Talks
+      </a>
+      <a
+        href={resolveRelative(slug, "about" as FullSlug)}
+        class={isAbout ? "site-nav-link active" : "site-nav-link"}
+      >
+        About
       </a>
     </nav>
   )

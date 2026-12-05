@@ -213,7 +213,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/garthschwer/garthschwer
+        GitHub: https://github.com/garthsch/garthschwer
     layout:
       position: footer
       priority: 50
