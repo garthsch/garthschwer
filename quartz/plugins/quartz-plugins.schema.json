@@ -783,11 +783,16 @@
             "includeItalic": {
               "type": "boolean",
               "description": "Also load the italic styles"
+            },
+            "opticalSize": {
+              "type": "string",
+              "pattern": "^[0-9]+(\\.\\.[0-9]+)?$",
+              "description": "Optical-size (opsz) axis range to request, e.g. \"9..144\""
             }
           }
         }
       ],
-      "description": "A font name (any Google Font), or { name, weights, includeItalic }"
+      "description": "A font name (any Google Font), or { name, weights, includeItalic, opticalSize }"
     },
     "configurationPatch": {
       "$comment": "Generated from $defs.configuration by quartz/cli/config-schema.js; don't edit.",

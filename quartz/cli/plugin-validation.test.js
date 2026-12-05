@@ -305,6 +305,7 @@ describe("shipped configs", () => {
     assert.deepStrictEqual(Object.keys(fontObject.properties).sort(), [
       "includeItalic",
       "name",
+      "opticalSize",
       "weights",
     ])
   })

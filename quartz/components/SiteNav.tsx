@@ -25,7 +25,7 @@ const SiteNav: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         href={resolveRelative(slug, "talks-about" as FullSlug)}
         class={isTalksAbout ? "site-nav-link active" : "site-nav-link"}
       >
-        Talks/About
+        {"Talks & About"}
       </a>
     </nav>
   )

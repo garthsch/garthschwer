@@ -21,6 +21,8 @@ export type FontSpecification =
       name: string
       weights?: number[]
       includeItalic?: boolean
+      /** Optical-size axis range for variable fonts that have one, e.g. "9..144" (Fraunces). */
+      opticalSize?: string
     }
 
 export interface Theme {

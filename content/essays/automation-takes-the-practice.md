@@ -4,6 +4,10 @@ publish: true
 type: essay
 date: 2026-12-05
 description: AI triage removes the moments where an analyst's judgment gets formed and checked. The capability fades while the dashboards stay green, and the gap shows up when the machine hands control back.
+domains:
+  - Security operations
+  - AI governance
+  - Contemplative practice
 built_from:
   - concepts/reverse-centaur-skill-decay-mechanism-gendlin-s-felt-sense.md
   - concepts/reverse-centaur-theory-of-ai-usage.md

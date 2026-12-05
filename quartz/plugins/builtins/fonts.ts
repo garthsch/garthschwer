@@ -152,24 +152,37 @@ interface MergedFont {
   name: string
   weights: Set<number>
   italic: boolean
+  opticalSize?: string
 }
 
 function mergeInto(map: Map<string, MergedFont>, role: FontRole, spec: FontSpecification) {
-  const { name, weights, includeItalic } = typeof spec === "string" ? { name: spec } : spec
+  const { name, weights, includeItalic, opticalSize } =
+    typeof spec === "string" ? { name: spec } : spec
   const resolvedWeights = weights ?? DEFAULT_WEIGHTS[role]
   const italic = includeItalic ?? DEFAULT_ITALIC[role]
   const existing = map.get(name)
   if (existing) {
     for (const w of resolvedWeights) existing.weights.add(w)
     if (italic) existing.italic = true
+    if (opticalSize && !existing.opticalSize) existing.opticalSize = opticalSize
   } else {
-    map.set(name, { name, weights: new Set(resolvedWeights), italic })
+    map.set(name, { name, weights: new Set(resolvedWeights), italic, opticalSize })
   }
 }
 
 /** Google Fonts css2 `family` value; a single weight still names its axis unless it's 400. */
 function formatMerged(entry: MergedFont): string {
   const weights = [...entry.weights].sort((a, b) => a - b)
+  // With an optical-size axis every tuple names ital (if any), opsz and wght, in that
+  // (alphabetical) order, as Google Fonts css2 requires.
+  if (entry.opticalSize) {
+    const opsz = entry.opticalSize
+    if (entry.italic) {
+      const tuples = [0, 1].flatMap((i) => weights.map((w) => `${i},${opsz},${w}`))
+      return `${entry.name}:ital,opsz,wght@${tuples.join(";")}`
+    }
+    return `${entry.name}:opsz,wght@${weights.map((w) => `${opsz},${w}`).join(";")}`
+  }
   const defaultWeight = weights.length === 1 && weights[0] === 400
   if (entry.italic) {
     if (defaultWeight) return `${entry.name}:ital@0;1`

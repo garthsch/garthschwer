@@ -1134,6 +1134,19 @@ describe("fonts built-in", () => {
     )
   })
 
+  test("an optical-size axis is requested as ital,opsz,wght tuples", () => {
+    const single = (spec: object) =>
+      decodeURIComponent(googleFontHref(resolveFontSpecs({ title: spec as never }, {})))
+    assert.match(
+      single({ name: "Fraunces", weights: [300, 500], includeItalic: true, opticalSize: "9..144" }),
+      /family=Fraunces:ital,opsz,wght@0,9\.\.144,300;0,9\.\.144,500;1,9\.\.144,300;1,9\.\.144,500&/,
+    )
+    assert.match(
+      single({ name: "Newsreader", weights: [400], opticalSize: "6..72" }),
+      /family=Newsreader:opsz,wght@6\.\.72,400&/,
+    )
+  })
+
   test("fontOrigin unset follows the theme's font settings (#2741)", () => {
     const googleFonts = { fontOrigin: "googleFonts", cdnCaching: true }
     assert.strictEqual(fontOriginOf({}, googleFonts), "googleFonts")

@@ -17,21 +17,38 @@ configuration:
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
+    # Design direction A (literary): Fraunces display, Newsreader body,
+    # paper / ink / oxblood. Light theme only for now (darkmode toggle disabled).
+    # opticalSize requests the opsz axis (added to quartz/plugins/builtins/fonts.ts);
+    # without it Google serves one default optical size and lines set ~7% wider than A.
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header:
+        name: Fraunces
+        weights:
+          - 300
+          - 400
+          - 500
+        includeItalic: true
+        opticalSize: "9..144"
+      body:
+        name: Newsreader
+        weights:
+          - 400
+          - 500
+        includeItalic: true
+        opticalSize: "6..72"
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f5efe4"
+        lightgray: "#d9cfbf"
+        gray: "#6b6155"
+        darkgray: "#1f1b16"
+        dark: "#1f1b16"
+        secondary: "#8a2c1d"
+        tertiary: "#8a2c1d"
+        highlight: rgba(138, 44, 29, 0.06)
+        textHighlight: rgba(138, 44, 29, 0.18)
       darkMode:
         light: "#161618"
         lightgray: "#393639"
@@ -140,7 +157,7 @@ plugins:
   - source: "@quartz-community/backlinks"
     enabled: true
     options:
-      hideWhenEmpty: false
+      hideWhenEmpty: true
     layout:
       position: right
       priority: 30
@@ -151,7 +168,7 @@ plugins:
       priority: 10
       condition: not-index
   - source: "@quartz-community/content-meta"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 20
@@ -167,7 +184,7 @@ plugins:
       position: header
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: header
       priority: 40
@@ -179,7 +196,7 @@ plugins:
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 5
