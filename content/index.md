@@ -11,45 +11,39 @@ type: index
 <ul class="garden-list">
   <li class="garden-item">
     <div class="garden-item-head">
-      <strong>[[essays/fixture-essay|Governance at the Edge of Agency]]</strong>
-      <span class="garden-item-meta"><span class="type-badge">Essay</span><span>2026-11-20</span></span>
+      <strong><a href="./essays/automation-takes-the-practice" class="internal">AI triage erodes the practice that keeps analyst judgment calibrated</a></strong>
+      <span class="garden-item-meta"><span class="type-badge">Essay</span><span>2026-12-05</span></span>
     </div>
-    <span>Fixture essay on how cyber/AI governance, tokenomic incentives, and tabletop rule systems rhyme.</span>
+    <span>AI triage removes the moments where an analyst's judgment gets formed and checked. The capability fades while the dashboards stay green, and the gap shows up when the machine hands control back.</span>
   </li>
 </ul>
 
 [[essays/index|All essays →]]
 
-## Start here
-
-<ul class="garden-list">
-  <li class="garden-item">
-    <div class="garden-item-head">
-      <strong>[[notes/fixture-note|Incentives, Ritual, and Contemplative Attention]]</strong>
-      <span class="garden-item-meta"><span class="type-badge">Note</span><span>2026-12-01</span></span>
-    </div>
-    <span>Fixture working note bridging mechanism design, myth, TTRPGs, and contemplative practice.</span>
-  </li>
-  <li class="garden-item">
-    <div class="garden-item-head">
-      <strong>[[talks-about|Talks / About]]</strong>
-      <span class="garden-item-meta"><span class="type-badge">Talks/About</span><span>Stub</span></span>
-    </div>
-    <span>Landing page stub for biography and talks.</span>
-  </li>
-</ul>
-
 ## Cross-domain entry points
 
 <div class="cross-domain-grid">
   <div class="cross-domain-card">
-    <strong>Cyber, AI &amp; Mechanism Design</strong>
-    <p>Where threat modelling meets tokenomics and institutional rules: [[essays/fixture-essay|Governance at the Edge of Agency]].</p>
-  </div>
-  <div class="cross-domain-card">
-    <strong>Myth, TTRPG &amp; Contemplative Practice</strong>
-    <p>How shared fiction, ritual, and attention shape coordination: [[notes/fixture-note|Incentives, Ritual, and Contemplative Attention]].</p>
+    <strong>Security operations, aviation &amp; the felt sense</strong>
+    <p>Bainbridge's ironies of automation, pilots and the magenta line, and Gendlin's Focusing, applied to AI in the SOC: <a href="./essays/automation-takes-the-practice" class="internal">AI triage erodes the practice that keeps analyst judgment calibrated</a>.</p>
   </div>
 </div>
 
-[[notes/index|Browse the full garden index →]]
+## Around the garden
+
+<ul class="garden-list">
+  <li class="garden-item">
+    <div class="garden-item-head">
+      <strong><a href="./notes/" class="internal">Notes — Garden Index</a></strong>
+      <span class="garden-item-meta"><span class="type-badge">Notes</span><span>Index</span></span>
+    </div>
+    <span>Shorter working notes, published as they are ready.</span>
+  </li>
+  <li class="garden-item">
+    <div class="garden-item-head">
+      <strong><a href="./talks-about" class="internal">Talks / About</a></strong>
+      <span class="garden-item-meta"><span class="type-badge">Talks/About</span><span>Page</span></span>
+    </div>
+    <span>Who writes this site, and where to start reading.</span>
+  </li>
+</ul>

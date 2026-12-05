@@ -8,6 +8,10 @@
   }
 
   @media all and ($desktop) {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 2.5rem;
+    box-sizing: border-box;
     grid-template-columns: minmax(0, 1fr) 290px;
     grid-template-rows: auto auto auto;
     column-gap: 2.5rem;

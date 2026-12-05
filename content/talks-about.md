@@ -2,23 +2,14 @@
 title: Talks / About
 publish: true
 type: page
-date: 2026-12-03
-description: Stub page for Garth's biography and talks.
+date: 2026-12-05
+description: Who writes this site, and where to start reading.
 ---
 
-_Stub page — to be written by Garth._
+Garth Schwer writes here on cyber and AI governance, tokenomics, myth, TTRPG design, and contemplative practice.
 
-## About
+## Start reading
 
-_[Biography placeholder — intentionally left blank.]_
-
-## Talks
-
-_[Talks and appearances placeholder — intentionally left blank.]_
-
-## Around the garden
-
-- [[essays/index|Essays]]
+- Essay: [[essays/automation-takes-the-practice|AI triage erodes the practice that keeps analyst judgment calibrated]]
+- [[essays/index|All essays]]
 - [[notes/index|Notes — Garden Index]]
-- [[essays/fixture-essay|Governance at the Edge of Agency]]
-- [[notes/fixture-note|Incentives, Ritual, and Contemplative Attention]]
